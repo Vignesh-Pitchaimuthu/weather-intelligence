@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence",
+  "description": "A smart, responsive weather dashboard with 7-day forecast, temperature trend charts, and tailored planning recommendations using the Open-Meteo APIs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
